@@ -1,0 +1,213 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* Force light mode for the entire app */
+:root {
+  color-scheme: light only;
+}
+
+html {
+  background-color: white !important;
+}
+
+body {
+  background-color: white !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 1px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 1px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b8941f;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Font styles */
+.font-pixel {
+  font-family: 'Press Start 2P', cursive;
+  line-height: 1.5;
+}
+
+/* Animation for floating elements */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Shake animation for invalid input */
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  10%, 30%, 50%, 70%, 90% {
+    transform: translateX(-5px);
+  }
+  20%, 40%, 60%, 80% {
+    transform: translateX(5px);
+  }
+}
+
+.shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* Prevent mobile zoom on input focus */
+@media (max-width: 768px) {
+  input, textarea, select {
+    font-size: 16px !important;
+  }
+}
+
+/* Canvas touch-action for mobile game controls */
+canvas {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Ensure good contrast for all text */
+.text-gray-800, .text-gray-700, .text-gray-600, .text-gray-500 {
+  color: rgb(31 41 55) !important;
+}
+
+/* Responsive container widths */
+@media (min-width: 1024px) {
+  .max-w-2xl {
+    max-width: 48rem;
+  }
+  .max-w-3xl {
+    max-width: 56rem;
+  }
+  .max-w-4xl {
+    max-width: 64rem;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .min-h-screen {
+    background: #1a1a1a !important;
+  }
+  
+  /* Text color fixes */
+  .text-gray-800 {
+    color: #e5e5e5 !important;
+  }
+  
+  .text-gray-700 {
+    color: #d4d4d4 !important;
+  }
+  
+  .text-gray-600 {
+    color: #a3a3a3 !important;
+  }
+  
+  .text-gray-500 {
+    color: #737373 !important;
+  }
+  
+  /* Background fixes */
+  .bg-white {
+    background-color: #2a2a2a !important;
+  }
+  
+  .bg-white\/80 {
+    background-color: rgba(42, 42, 42, 0.8) !important;
+  }
+  
+  .bg-gray-50 {
+    background-color: #3a3a3a !important;
+  }
+  
+  .bg-gray-100 {
+    background-color: #404040 !important;
+  }
+  
+  /* Border colors */
+  .border-gray-300 {
+    border-color: #525252 !important;
+  }
+  
+  .border-gray-400 {
+    border-color: #626262 !important;
+  }
+  
+  .border-gray-600 {
+    border-color: #828282 !important;
+  }
+  
+  .border-gray-800 {
+    border-color: #a3a3a3 !important;
+  }
+  
+  /* Input fields */
+  input, textarea, select {
+    background-color: #3a3a3a !important;
+    color: #e5e5e5 !important;
+    border-color: #525252 !important;
+  }
+  
+  input::placeholder, textarea::placeholder {
+    color: #737373 !important;
+  }
+  
+  /* Hover states */
+  .hover\:border-gray-400:hover {
+    border-color: #737373 !important;
+  }
+  
+  /* Special wedding colors - keep them vibrant */
+  .bg-wedding-gold {
+    background-color: #D4AF37 !important;
+    color: #1a1a1a !important;
+  }
+  
+  .text-wedding-gold {
+    color: #D4AF37 !important;
+  }
+  
+  .bg-wedding-pink\/20 {
+    background-color: rgba(255, 182, 193, 0.2) !important;
+  }
+  
+  .bg-wedding-gold\/10 {
+    background-color: rgba(212, 175, 55, 0.15) !important;
+  }
+  
+  /* Canvas for game */
+  canvas {
+    border-color: #a3a3a3 !important;
+    background-color: #2a2a2a !important;
+  }
+  
+  /* Shadow adjustments */
+  .shadow-lg, .shadow-xl, .shadow-2xl {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5) !important;
+  }
+}
